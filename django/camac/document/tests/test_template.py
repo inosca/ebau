@@ -9,7 +9,7 @@ from caluma.caluma_workflow.models import WorkItem
 from django.core.management import call_command
 from django.urls import reverse
 from django.utils.timezone import make_aware
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from lxml import etree
 from pytest_lazy_fixtures import lf, lfc
 from rest_framework import status

@@ -14,7 +14,7 @@ from django.db.utils import OperationalError
 from django.http import JsonResponse
 from django.utils.module_loading import import_string
 from django.views.decorators.csrf import csrf_exempt
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from rest_framework import exceptions
 
 from camac import jinja
